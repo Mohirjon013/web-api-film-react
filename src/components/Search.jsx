@@ -15,8 +15,6 @@ function Search({setTitle, setScore, setMax, setMin}) {
             <div class="row1">
                 <input onChange={(e) => setScore(e.target.value)} type="number" placeholder="score" id="score"/>
             </div>
-            <button class="btn" type="button">button</button>
-
         </div>
     )
 }
